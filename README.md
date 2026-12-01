@@ -12,7 +12,7 @@ This project models blueberry yield across training, holdout, and test splits wh
 * **Fine tuning:** Fine-tunes `Ridge` regularization (`alpha`), plots learning curves to inspect convergence and bias–variance trade-offs, and evaluates holdout performance using **MAE**, **MedAE**, **RMSE**, and residual analysis.
 * **Test inference:** Generates yield predictions on the test dataset using the finalized model.
 
-##Run the notebook
+## Run the notebook
 Install the required packages in your Python environment:
 
 `python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn`
